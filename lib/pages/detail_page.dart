@@ -4,7 +4,7 @@ class DetailPage extends StatelessWidget {
 
   final dynamic food;
 
-  DetailPage({required this.food});
+  const DetailPage({super.key, required this.food});
 
   @override
   Widget build(BuildContext context) {
